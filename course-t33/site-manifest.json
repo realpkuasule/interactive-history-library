@@ -1,5 +1,5 @@
 {
-  "packageIdentity": "53a0545a381f5994774a3e2dd12392d0106006f713bffbb4136854138727a470",
+  "packageIdentity": "2a2b6ffcee1f0b2c561c9bcf58f76cf2f30e1ed417114d195d57513635cd18e0",
   "files": [
     {
       "path": "catalog.js",
@@ -33,8 +33,8 @@
     },
     {
       "path": "lessons/dW5pdC10aHJlZS1raW5nZG9tcy1qaW4tbm9ydGhlcm4tc291dGhlcm4/index.html",
-      "sha256": "e87f0c25b0e45fef9cc1b9b796a92a5980e46fee79c4fd50d9c22e3fad374a7b",
-      "size": 44062
+      "sha256": "f4122d9b0fff47fa7de9ce5e9d9e3ad3da6fd630b234e509b0698704a61ed53c",
+      "size": 44155
     },
     {
       "path": "series/SFMtQ04.html",
