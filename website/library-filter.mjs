@@ -56,7 +56,7 @@ export function filterProjects(projects, { keyword = '', year = '', date = '', c
   const yearText = String(year).trim();
   const yearIndex = yearText ? (yearText.startsWith('-') ? 1 - Math.abs(Number(yearText)) : Number(yearText)) : null;
   const dateText = String(date).trim();
-  if (yearText && (!/^(?:[0-9]{4}|-[0-9]{1,4})$/.test(yearText) || /^0/.test(yearText.replace('-', '')))) return [];
+  if (yearText && (!/^-?[0-9]{1,4}$/.test(yearText) || Number(yearText) === 0)) return [];
   if (dateText && !validDate(dateText)) return [];
   const tokens = String(keyword).trim().toLocaleLowerCase().split(/\s+/u).filter(Boolean);
   const countryCode = String(country).trim();

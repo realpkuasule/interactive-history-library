@@ -353,6 +353,42 @@
         "alt": "课程封面合成图：秦始皇评价",
         "caption": "《评价秦始皇，为什么不能只算功过？》课程封面（课程自制合成图，非史料影像）。"
       }
+    },
+    {
+      "id": "three-kingdoms-jin-northern-southern",
+      "resourceId": "unit-three-kingdoms-jin-northern-southern",
+      "title": "三国两晋南北朝：政权分合之间，人们怎样安家？",
+      "description": "从朱然墓漆器、江南丰年的记载和元绪墓志出发，看看政权分合怎样影响人们种地、迁居和归葬。",
+      "tags": [
+        "高中历史",
+        "三国两晋南北朝",
+        "中国古代史",
+        "江南开发",
+        "北魏迁都",
+        "史料阅读"
+      ],
+      "focus": {
+        "start": "0220-01-01",
+        "end": "0589-12-31"
+      },
+      "dates": [],
+      "countries": [
+        {
+          "code": "CN",
+          "label": "中国"
+        }
+      ],
+      "urls": {
+        "github": "https://realpkuasule.github.io/interactive-history-library/course-t33/lessons/dW5pdC10aHJlZS1raW5nZG9tcy1qaW4tbm9ydGhlcm4tc291dGhlcm4/index.html",
+        "vercel": "https://interactive-history-library.vercel.app/course-t33/lessons/dW5pdC10aHJlZS1raW5nZG9tcy1qaW4tbm9ydGhlcm4tc291dGhlcm4/index.html",
+        "bilibili": "https://www.bilibili.com/video/BV1AD1ezKEXY/"
+      },
+      "bilibiliUrl": "https://www.bilibili.com/video/BV1AD1ezKEXY/",
+      "cover": {
+        "path": "covers/three-kingdoms-jin-northern-southern.jpg",
+        "alt": "三国两晋南北朝课封面，配朱然墓出土的贵族生活图漆盘照片",
+        "caption": "马鞍山朱然墓出土贵族生活图漆盘。摄影 Siyuwj。封面用原照片裁切排版，采用 CC BY-SA 4.0。"
+      }
     }
   ]
 }
